@@ -1,0 +1,44 @@
+.marker {
+    color: red;
+    font-size: 32px;
+}
+
+textarea.address {
+    margin-bottom: 8px;
+    resize: none;
+    width: -webkit-fill-available;
+}
+
+.btn-container {
+    display: flex;
+}
+
+.button {
+    margin-left: 4px;
+    width: 100%;
+}
+
+#loader {
+    display: none;
+    position: absolute;
+    bottom: 60px;
+    right: 10px;
+}
+
+#instructions {
+    display: none;
+    position: absolute;
+    top: 10px;
+    right: 50px;
+}
+
+.id {
+    display: flex;
+    justify-content: center;
+    margin-top: -10px;
+}
+
+.id span {
+    font-size: 14px;
+    color: #198754;
+}

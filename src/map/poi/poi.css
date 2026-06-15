@@ -1,0 +1,13 @@
+.maplibre-ctrl-poi {
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: auto;
+}
+
+.maplibre-ctrl-poi-on {
+  background-image: url("poi-on.svg");
+}
+
+.maplibre-ctrl-poi-off {
+  background-image: url("poi-off.svg");
+}
